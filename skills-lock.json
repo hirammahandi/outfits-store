@@ -1,0 +1,26 @@
+{
+  "skills": {
+    "migrate-nativewind-to-uniwind": {
+      "commit": "7a921409beca62e96099055ef2c56d2ca936b658",
+      "computedHash": "ee486630fab7a63de73089db93de5ee6486f94bedf4cf77f94c1be0d3908e9f0",
+      "skillPath": "skills/migrate-nativewind-to-uniwind/SKILL.md",
+      "source": "uni-stack/uniwind",
+      "sourceType": "github"
+    },
+    "uniwind": {
+      "commit": "7a921409beca62e96099055ef2c56d2ca936b658",
+      "computedHash": "43835f77c461e5bffe31e69358b0be2c089b9d05f2068026e731da66df97e3d7",
+      "skillPath": "skills/uniwind/SKILL.md",
+      "source": "uni-stack/uniwind",
+      "sourceType": "github"
+    },
+    "uniwind-react-native-to-nitro-ui-migration": {
+      "commit": "7a921409beca62e96099055ef2c56d2ca936b658",
+      "computedHash": "7f5318510971a7fe653b95b22fc4afa32f88155efc1b414d7758585fd73c4748",
+      "skillPath": "skills/uniwind-react-native-to-nitro-ui-migration/SKILL.md",
+      "source": "uni-stack/uniwind",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

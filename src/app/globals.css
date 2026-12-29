@@ -1,0 +1,49 @@
+@import "tailwindcss";
+@import "uniwind";
+
+@source "../**/*.{ts,tsx}";
+
+@theme {
+  --color-background: #fff7fc;
+  --color-secondary: #8b93ff;
+  --color-primary: #5755fe;
+  --color-accent: #ff71cd;
+}
+
+@layer theme {
+  :root {
+    @variant light {
+      --color-background: #fff7fc;
+      --color-foreground: #1c1630;
+      --color-card: #ffffff;
+      --color-muted: #6b6280;
+      --color-border: #eadff0;
+      --color-primary: #5755fe;
+      --color-primary-foreground: #ffffff;
+      --color-secondary: #8b93ff;
+      --color-secondary-foreground: #1c1630;
+      --color-accent: #ff71cd;
+      --color-accent-foreground: #1c1630;
+      --color-destructive: #d92d20;
+      --color-destructive-foreground: #ffffff;
+      --color-input: #ffffff;
+    }
+
+    @variant dark {
+      --color-background: #16121f;
+      --color-foreground: #fff7fc;
+      --color-card: #221c2e;
+      --color-muted: #b7adc8;
+      --color-border: #3a314c;
+      --color-primary: #8b93ff;
+      --color-primary-foreground: #16121f;
+      --color-secondary: #5755fe;
+      --color-secondary-foreground: #fff7fc;
+      --color-accent: #ff71cd;
+      --color-accent-foreground: #16121f;
+      --color-destructive: #f97066;
+      --color-destructive-foreground: #16121f;
+      --color-input: #221c2e;
+    }
+  }
+}

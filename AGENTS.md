@@ -1,3 +1,15 @@
+# Project rules and patterns (mandatory)
+
+The architecture, folder structure, file naming, code patterns, git workflow, and implementation rules for this project are defined in [`docs/reusable-patterns.md`](docs/reusable-patterns.md).
+
+Those rules and patterns are **strict and mandatory** in every conversation with the agent.
+
+Before implementing, modifying, reviewing, planning, or answering questions about code, architecture, routing, UI, data fetching, forms, git branches, commits, or merge requests:
+
+1. Read `docs/reusable-patterns.md` (the full document, or every section that applies to the current task).
+2. Apply those rules and patterns exactly. Do not invent alternative structures, suffixes, naming, or conventions.
+3. If a generic instruction in this file conflicts with `docs/reusable-patterns.md` on project architecture, code patterns, or workflow, follow `docs/reusable-patterns.md`.
+
 This is an Expo/React Native mobile application. Prioritize mobile-first patterns, performance, and cross-platform compatibility.
 
 ## Expo has changed — do not trust your training data
@@ -66,7 +78,11 @@ For work on Expo apps or Expo Services, start with the `expo-overview` skill. If
 
 ## Package skills
 
-No package skills are available.
+Before using or modifying a package listed below, read its relevant skill for package-specific guidance.
+
+| Package | Skill | Read |
+| --- | --- | --- |
+| expo-sqlite | expo-sqlite | [node_modules/expo-sqlite/skills/expo-sqlite/SKILL.md](node_modules/expo-sqlite/skills/expo-sqlite/SKILL.md) |
 
 Run `npx @expo/agent-cli skills:sync` after changing dependencies to refresh this index. Run `npx @expo/agent-cli skills:list` to see available package skills.
 
